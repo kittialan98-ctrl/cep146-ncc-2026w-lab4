@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int main(void) {
+	printf("Hello from steaven's Custom C PROGRAM!\n");
+  return 0;
+}
